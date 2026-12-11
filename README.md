@@ -33,4 +33,4 @@ Use a Python/Jupyter environment with the packages imported in the notebook, obt
 Independent temporal and external-dataset evaluation, leakage-resistant validation, robustness to evolving phishing tactics, and assessment of false positives are important next steps. This repository documents an educational experiment, not a production-ready security system.
 
 ---
-[Academic and research portfolio](https://github.com/thayajneh/ThaierS1)
+[Academic and research portfolio](https://github.com/thayajneh)
